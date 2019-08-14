@@ -34,7 +34,7 @@ v3 版本，更加好用了。新年快乐！<br />
 <h2 id="温馨提示">温馨提示</h2>
 
 <p><strong>特么这个脚本没有挖矿，没有挖矿，没有挖矿。</strong> 我很抱歉……认真的开了个玩笑<br />
-脚本是开源的，开源地址： <a href="https://github.com/leeming87v5/v2ray" rel="nofollow" target="_blank">https://github.com/233boy/v2ray</a></p>
+脚本是开源的，开源地址： <a href="https://github.com/leeming87v5/v2ray" rel="nofollow" target="_blank">https://github.com/leeming87v5/v2ray</a></p>
 
 <h2 id="功能特点">功能特点</h2>
 
@@ -218,8 +218,8 @@ Telegram 群组：<a href="https://t.me/blog233" rel="nofollow" target="_blank">
      https://t.me/blog233 
 </a>
 <br />
-Github 反馈：<a href="https://github.com/233boy/v2ray/issues" rel="nofollow" target="_blank">
-     https://github.com/233boy/v2ray/issues 
+Github 反馈：<a href="https://github.com/leeming87v5/v2ray/issues" rel="nofollow" target="_blank">
+     https://github.com/leeming87v5/v2ray/issues 
 </a>
 <br />
 任何有关于 V2Ray 的问题，请自行到 V2Ray 官方反馈。<br />
@@ -229,13 +229,13 @@ Github 反馈：<a href="https://github.com/233boy/v2ray/issues" rel="nofollow" 
 <h2 id="备份">备份</h2>
 
 <p>为了避免由于不可抗拒的原因所造成本人主动删除脚本，所以建议请将本脚本 Fork 一份<br />
-备份地址：<a href="https://github.com/233boy/v2ray/fork" rel="nofollow" target="_blank">
-     https://github.com/233boy/v2ray/fork 
+备份地址：<a href="https://github.com/leeming87v5/v2ray/fork" rel="nofollow" target="_blank">
+     https://github.com/leeming87v5/v2ray/fork 
 </a>
 <br />
 安装方法，确保你已经 Fork 了脚本，将 233boy 修改成你的 Github 用户名</p>
 
-<pre><code>git clone https://github.com/233boy/v2ray -b master
+<pre><code>git clone https://github.com/leeming87v5/v2ray -b master
 cd v2ray
 chmod +x install.sh
 ./install.sh local
